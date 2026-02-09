@@ -1,0 +1,92 @@
+Overview
+
+This project explores how teaching practices and student behaviors relate to academic performance at a fictional public high school. Using simulated data, the analysis examines relationships between student demographics, extracurricular involvement, homework habits, teacher experience, teaching style, and academic outcomes such as GPA and test scores.
+
+The goal is to demonstrate practical data analysis skills while focusing on real-world education questions.
+
+Why This Project
+
+This project showcases core data analyst skills, including:
+
+Cleaning and preparing CSV-based datasets
+
+Exploratory data analysis (EDA)
+
+Identifying trends and correlations
+
+Creating clear, informative visualizations
+
+Translating data findings into actionable insights
+
+Dataset
+
+The analysis uses a fictional dataset designed to resemble a real public high school environment.
+
+Student Data
+
+Grade level (9–12)
+
+Background (Urban, Suburban, Rural)
+
+Number of extracurricular activities
+
+Weekly homework hours
+
+GPA
+
+Standardized test score
+
+Teacher Data
+
+Years of experience
+
+Education level
+
+Teaching style (Traditional, Blended, Progressive)
+
+Class size
+
+Key Insights
+Extracurricular Activities
+
+Students involved in more extracurricular activities tend to perform better academically.
+
+Students with 4+ activities average a 3.6 GPA
+
+Students with 0–1 activities average a 2.8 GPA
+
+Strong positive correlation (0.65)
+
+Teacher Experience
+
+More experienced teachers are associated with higher student performance.
+
+10+ years experience → average GPA 3.5
+
+0–5 years experience → average GPA 3.0
+
+Teaching Style
+
+Teaching approach matters:
+
+Progressive: 3.4 GPA
+
+Blended: 3.3 GPA
+
+Traditional: 3.1 GPA
+
+Student Background
+
+Academic performance varies slightly by background:
+
+Suburban: 3.3 GPA
+
+Urban: 3.2 GPA
+
+Rural: 3.0 GPA
+
+Homework Habits
+
+Homework time shows the strongest relationship with GPA.
+
+Correlation coefficient: 0.72
